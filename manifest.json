@@ -1,11 +1,11 @@
 {
-  "latestVersion": "11.0.48",
+  "latestVersion": "11.0.49",
   "minRequiredVersion": "11.0.0",
-  "patchPath": "patches/friend-core-v11.0.48.wgc",
-  "patchUrl": "https://raw.githubusercontent.com/mikefern2246/wgc-updates/main/patches/friend-core-v11.0.48.wgc",
-  "patchSha256": "3045fa4d2a61c4ae684798eeef3ef9c766f7d97143bbad2cb800d31b3ab78516",
+  "patchPath": "patches/friend-core-v11.0.49.wgc",
+  "patchUrl": "https://raw.githubusercontent.com/mikefern2246/wgc-updates/main/patches/friend-core-v11.0.49.wgc",
+  "patchSha256": "c02a4be427b19425bf61ea25142d7d00497ac0fe68dbff1b6990018fec8f1a1a",
   "releaseNotes": "",
-  "updatedAt": "2026-11-28T19:15:39.918Z",
+  "updatedAt": "2026-11-28T21:05:36.689Z",
   "killSwitch": false,
   "killMessage": "",
   "globalPause": false,
@@ -14,7 +14,7 @@
   "forceRollback": false,
   "syncPresetsToken": "1795117676581",
   "forceRestartToken": "1795117826801",
-  "supportWebhookEnc": "WGC1S:uHpOOrQHKp/pj/fYi9oI4sMlcAn413We2A2OFPeO94mwHjab9UrdnlgbAwnYRCaZr9y/23u8KqKJn0n6TGZBrA1u+h/IVnnju55IevprjG7dju6r0sec2mxIuJijopUeky8lm0pG3nNL7Pcc9ztnC1QB9ZVgYwNquD0G+leHhD3Juh6Hpmrlfh0H9PF4lf91qcGopX0=",
+  "supportWebhookEnc": "WGC1S:0eshBH8Ni9eumUEaEMYFFnWMPhPGh3viEBH+tEpAHiY838sxgG6SlzYuTid6INzVgE/Hdpr0j6VQ/wNX7MkbGF/Z+hqSl9ncIz9uRy9c4mHDC34gQZt2AmNCl5dPpz3PUhV9Ab2MSjzF1hYvv9rlPajT5hPUwLe1vuV9hPR2g/HLo/vhY8sqGfnwnhHEO2MFKTJ131g=",
   "allowedHwids": {
     "WGC-DC48-9F2A-4843-C5D5": {
       "name": "Fern",
