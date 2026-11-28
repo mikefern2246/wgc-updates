@@ -5,7 +5,7 @@
   "patchUrl": "https://raw.githubusercontent.com/mikefern2246/wgc-updates/main/patches/friend-core-v11.0.48.wgc",
   "patchSha256": "3045fa4d2a61c4ae684798eeef3ef9c766f7d97143bbad2cb800d31b3ab78516",
   "releaseNotes": "",
-  "updatedAt": "2026-11-28T18:28:50.062Z",
+  "updatedAt": "2026-11-28T19:15:39.918Z",
   "killSwitch": false,
   "killMessage": "",
   "globalPause": false,
@@ -14,7 +14,7 @@
   "forceRollback": false,
   "syncPresetsToken": "1795117676581",
   "forceRestartToken": "1795117826801",
-  "supportWebhookEnc": "WGC1S:4bdvxhPB9wp4SxGCs8+aCUyefq7oyEzdsgO8XBDAIDhoQYkynSa8kqYn0ZvfmOSOxcdXiSbV+anuhu8yZAzl7YK9kOTSbVD+Bd4LidP/1/CNiAxTmsceQ8Fkpwgu9cI5ykxRoVxOBReiQzI7tZW6OtIm+7kBlN5DYt1+XSbtFjGELotA7ymAzlp7nrVnr66b0BSKs8w=",
+  "supportWebhookEnc": "WGC1S:uHpOOrQHKp/pj/fYi9oI4sMlcAn413We2A2OFPeO94mwHjab9UrdnlgbAwnYRCaZr9y/23u8KqKJn0n6TGZBrA1u+h/IVnnju55IevprjG7dju6r0sec2mxIuJijopUeky8lm0pG3nNL7Pcc9ztnC1QB9ZVgYwNquD0G+leHhD3Juh6Hpmrlfh0H9PF4lf91qcGopX0=",
   "allowedHwids": {
     "WGC-DC48-9F2A-4843-C5D5": {
       "name": "Fern",
@@ -51,7 +51,7 @@
         "BAG_AUTO_TRASH",
         "MARKET_MANUAL"
       ],
-      "diagRequestToken": "1795886481243_5ad4",
+      "diagRequestToken": "1795893339916_fc4d",
       "diagRequestOpts": {
         "includeDom": true,
         "includeShot": false
