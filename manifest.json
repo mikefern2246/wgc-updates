@@ -5,7 +5,7 @@
   "patchUrl": "https://raw.githubusercontent.com/mikefern2246/wgc-updates/main/patches/friend-core-v11.0.52.wgc",
   "patchSha256": "c1862c396bf4da03fa93474d1192a5de62e956e70f88a1842426a12cb7f3ba72",
   "releaseNotes": "",
-  "updatedAt": "2026-12-01T07:19:19.328Z",
+  "updatedAt": "2026-12-01T13:06:45.675Z",
   "killSwitch": false,
   "killMessage": "",
   "globalPause": false,
@@ -14,7 +14,7 @@
   "forceRollback": false,
   "syncPresetsToken": "1795117676581",
   "forceRestartToken": "1795117826801",
-  "supportWebhookEnc": "WGC1S:+rAlyfZdv1/qkLbXimGGg6+34rUNp7VANdfkFOdAh2g3B2hppgXbQjp0vigacRMuQjzxhBraDlzAoU/BCTh8dlv+MM2e+XZ03DH30iB+z4FgNfjGWerbeJYjkFUAlXoPqv0zDSaYdMc/7bD5E7ExLDhg69SauTV7RCHseIuDTuNiLGaGfbBoDyzDD3r2zmYAiH2cGWs=",
+  "supportWebhookEnc": "WGC1S:Gx9MTC2FjaJ4q9GhtSrQRfbtxx1SGcEjh/dnTI0xFGxhkK+9hoZ8d5+ikz3KG4oNxHl7f3xV8IE5Lo+EY9u1qWxXF+gIqLbY3raNe8UYTjjwWMHr2b9/Qw5oqE95BS3LvKujb+NgDzL2GdV6vZMMQTl6d3d2u1gyxH3hyJ2dpoMnRaXTT5UViVyX3zARSbkpPggU+1E=",
   "allowedHwids": {
     "WGC-DC48-9F2A-4843-C5D5": {
       "name": "Fern",
@@ -64,6 +64,16 @@
     },
     "WGC-64D8-6867-7B27-6C9A": {
       "name": "fuxury",
+      "active": true,
+      "features": [
+        "STEALTH",
+        "DISCORD_BOT",
+        "BAG_AUTO_TRASH",
+        "MARKET_MANUAL"
+      ]
+    },
+    "WGC-09CB-D8A5-B205-5963": {
+      "name": "jj",
       "active": true,
       "features": [
         "STEALTH",
