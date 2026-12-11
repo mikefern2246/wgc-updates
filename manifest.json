@@ -1,11 +1,11 @@
 {
-  "latestVersion": "11.0.56",
+  "latestVersion": "11.0.57",
   "minRequiredVersion": "11.0.0",
-  "patchPath": "patches/friend-core-v11.0.56.wgc",
-  "patchUrl": "https://raw.githubusercontent.com/mikefern2246/wgc-updates/main/patches/friend-core-v11.0.56.wgc",
-  "patchSha256": "b623679c735f0cff6ee76cfc4d4512b8735580dc3fe8fb6cc3229728e7e15dce",
+  "patchPath": "patches/friend-core-v11.0.57.wgc",
+  "patchUrl": "https://raw.githubusercontent.com/mikefern2246/wgc-updates/main/patches/friend-core-v11.0.57.wgc",
+  "patchSha256": "e0dbe3ef5df1545d5c31e9a5fda44eab1cc1b5efccadd26f01b8d86b352db7e5",
   "releaseNotes": "อัพเดทเพิ่มระบบเซิร์ฟตอนไปฟาร์มได้",
-  "updatedAt": "2026-12-11T19:57:20.589Z",
+  "updatedAt": "2026-12-11T22:22:05.986Z",
   "killSwitch": false,
   "killMessage": "",
   "globalPause": false,
@@ -14,7 +14,7 @@
   "forceRollback": false,
   "syncPresetsToken": "1795117676581",
   "forceRestartToken": "1795117826801",
-  "supportWebhookEnc": "WGC1S:/4ohpiwYOzlH1dT/f/9Dq487naXrdaIm1tcCxi1QzGkHOxHNsOjmHQRJOGS+WeVrMhRRUlgMRcm23ZfJHeVHgPikiooQhRQGSkDmADQvOBSJAcc4/DzlI0CothyuRi7O5BAKON8/3lGP8aVkLLH1JkjnkFu2VBAIDCwGG58ymD+jbn1Og+bsBooNkv7asGqFINdzgM0=",
+  "supportWebhookEnc": "WGC1S:YHHuus5d/mruq2ETsT0ubVlN/FoK7aRmFfN4JHTt5vNbfVTHSNGh9R4TL83WteQfKLlKIEKa3JAgYzVNaP03C3jgT/+/GeCXQ75dQH2M76GjsPO8pbVRR5KvVPtrd26bkCXiEpwq+Fz4WSQ6Qod0He/ouJMuANnLI7WMW9ZlwOTn+GBr7IPy2G1qZSSTfjCfXk8kznY=",
   "allowedHwids": {
     "WGC-DC48-9F2A-4843-C5D5": {
       "name": "Fern",
